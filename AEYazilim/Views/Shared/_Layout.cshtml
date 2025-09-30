@@ -1,0 +1,311 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - AEYazilim</title>
+    <!-- Boxicons CSS -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/Style.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/AEYazilim.styles.css" asp-append-version="true" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <style>
+        /* Dark Mode + Glass Effect */
+        body {
+            background: #0d0d0d;
+            color: #f5f5f5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 80px; /* Header yüksekliği kadar */
+        }
+
+        .navbar {
+            background: rgba(0,0,0,0.5);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+        }
+
+            .navbar .nav-link {
+                color: #f5f5f5;
+                transition: color 0.3s;
+            }
+
+                .navbar .nav-link:hover {
+                    color:dimgrey;
+                }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header id="header" class="fixed-top">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container d-flex align-items-center">
+                <a class="navbar-brand d-flex align-items-center" href="/Index">
+                    <img src="~/images/logo.png"
+                         alt="AE Kod Teknolojisi"
+                         title="AE Kod Teknolojisi"
+                         class="img-fluid"
+                         style="max-height: 60px;" />
+                </a>
+            
+                </div>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link " asp-area="" asp-controller="Home" asp-action="Index">Ana Sayfa</a>
+                        </li>
+
+                        <!-- Kurumsal Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Kurumsal
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#hakkimizda"><i class="fa fa-info-circle me-2"></i>Hakkımızda</a></li>
+                                <li><a class="dropdown-item" href="#gizlilik"><i class="fa fa-shield-alt me-2"></i>Gizlilik Bildirimi</a></li>
+                                <li><a class="dropdown-item" href="#eposta"><i class="fa fa-info-circle me-2"></i>E-Posta Uyarı</a></li>
+                                <li><a class="dropdown-item" href="#stajyerbilgiformu"><i class="fa fa-shield-alt me-2"></i>Stajyer Bilgi Formu</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Ar-Ge Dropdown -->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Ar-Ge
+                            </a>
+                            <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#yapayzeka"><i class="fa fa-network-wired me-2"></i>Yapay Zeka</a></li>
+                            <li><a class="dropdown-item" href="#hukuk"><i class="fa fa-network-wired me-2"></i>Hukuk</a></li>
+                                <li><a class="dropdown-item" href="#IoT"><i class="fa fa-network-wired me-2"></i>IoT</a></li>
+                                <li><a class="dropdown-item" href="#biomedikalteknoloji"><i class="fa fa-heartbeat me-2"></i>Biomedikal Teknoloji</a></li>
+                                <li><a class="dropdown-item" href="#mobilteknoloji"><i class="fa fa-mobile-alt me-2"></i>Mobil Teknoloji</a></li>
+                                <li><a class="dropdown-item" href="#webteknoloji"><i class="fa fa-globe me-2"></i>Web Teknolojileri</a></li>
+                                <li><a class="dropdown-item" href="#bilisimdanismanligi"><i class="fa fa-user-tie me-2"></i>Bilişim Danışmanlığı</a></li>
+                                <li><a class="dropdown-item" href="#mutfak"><i class="fa fa-utensils me-2"></i>Mutfak</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#projeler"></i>Projeler</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="#iletisim"></i>İletişim</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" asp-area="" asp-controller="Odeme" asp-action="Index">Ödeme Sistemi</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container" style="margin-top:100px;">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+    <footer id="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="row">
+
+                    <!-- Logo ve Firma Bilgileri -->
+                    <div class="col-lg-3 col-md-6">
+                        <div class="footer-info">
+                            <h3>
+                                <img src="~/images/logo.png" title="AE Kod Teknolojisi" width="200" />
+                            </h3>
+                            <p>
+                                <strong>Adres:</strong>
+                                "Selçuk Üniversitesi Teknoloji Geliştirme Bölgesi Ardıçlı Mh Gürbulut Sk No:67/A2-Z06 Selçuklu 42003 Konya
+                                <br><br>
+                                <strong>Unvan:</strong> Ae Yazılım Teknoloji Ltd. Şti.
+                                <br>
+                                <strong>Telefon:</strong> +90 332 606 02 35
+                                <br>
+                                <strong>E-Posta:</strong> bilgi@aeyazilim.com
+                                <br>
+                                <strong>Vergi D:</strong> Meram V.D.
+                                <br>
+                                <strong>Vergi No:</strong> 0081880372
+                                <br>
+                                <strong>Mersis No:</strong> 0008188037200001
+                            </p>
+                            <div class="social-links mt-3">
+                                <a href="https://www.facebook.com/aeyazilim" target="_blank" class="facebook">
+                                    <i class="bx bxl-facebook"></i>
+                                </a>
+                                <a href="https://instagram.com/ae_yazilim" target="_blank" class="instagram">
+                                    <i class="bx bxl-instagram"></i>
+                                </a>
+                                <a href="https://www.linkedin/company/aeyazilim" target="_blank" class="linkedin">
+                                    <i class="bx bxl-linkedin"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ödeme Sistemi ve Yetkili -->
+                    <div class="col-lg-4 col-md-6 footer-newsletter">
+                        <h4>Ödeme Sistemi</h4>
+                        <p>
+                            Sanal pos alt yapısı BDDK tarafından faaliyet izni verilmiş Turk Elektronik Para A.Ş. hizmeti TURKPOS tarafından sağlanmaktadır.
+                        </p>
+                        <img src="https://param.com.tr/images/param-logo-v3-mor.svg" alt="ParamPOS" style="width:50%">
+                        <hr>
+                        <h4>Yetkili Kişi</h4>
+                        <p>Ahmet Büyükaslan</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright -->
+        <div class="container">
+            <div class="copyright">
+                "© Copyright"
+                <strong><span>Ae Yazılım Teknoloji</span></strong>
+                "Tüm Hakları Saklıdır."
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <script src="~/js/sections.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const nav = document.getElementById('navbarSupportedContent');
+        const sections = Array.from(document.querySelectorAll('section'));
+
+        // İlk açılışta açık kalacak section id'leri
+        const initiallyVisible = [
+            "yapayzeka",
+            "hukuk",
+            "biomedikalteknoloji",
+            "webteknoloji",
+            "mobilteknoloji",
+            "IoT",
+            "projeler",
+            "iletisim",
+            "referanslar"
+        ];
+
+        function hideAllSections() {
+            sections.forEach(s => s.classList.add('hidden'));
+        }
+
+        function showSectionById(id) {
+            if (!id) return;
+            const el = document.getElementById(id);
+            if (el) el.classList.remove('hidden');
+        }
+
+        // İlk açılışta sadece belirttiğin sectionlar görünsün
+        hideAllSections();
+        initiallyVisible.forEach(id => showSectionById(id));
+
+        // Navbar tıklamaları
+        nav.addEventListener('click', function (e) {
+            const link = e.target.closest('a');
+            if (!link) return;
+
+            const href = link.getAttribute('href') || '';
+
+            if (href.startsWith('#') && href.length > 1) {
+                e.preventDefault();
+                const targetId = href.slice(1);
+
+                // Navbar tıklanınca: önce tüm sectionları gizle
+                hideAllSections();
+
+                // Sadece tıklanan section görünsün
+                showSectionById(targetId);
+
+                // Sayfayı tıklanan sectiona kaydır
+                document.getElementById(targetId)?.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>
+
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const form = document.getElementById('stajyerForm');
+        const message = document.getElementById('formMessage');
+
+        // LocalStorage ile sadece bir kez doldurulabilmesini kontrol et
+        if(localStorage.getItem('stajyerFormDolduruldu')) {
+            form.style.display = 'none';
+            message.innerHTML = 'Zaten yanıt verdiniz. İlginiz için teşekkür ederiz.<br>Bu formu yalnızca bir kez doldurabilirsiniz.<br>Bu durumun hatalı olduğunu düşünüyorsanız formun sahibiyle bağlantı kurmayı deneyin.';
+            return;
+        }
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Basit form verisi kaydetme (örnek)
+            const formData = {
+                ad: form.ad.value,
+                soyad: form.soyad.value,
+                email: form.email.value,
+                telefon: form.telefon.value,
+                adres: form.adres.value,
+                uniAdi: form.uniAdi.value,
+                fakulteAdi: form.fakulteAdi.value,
+                sinif: form.sinif.value,
+                baslangic: form.baslangic.value
+            };
+
+            // LocalStorage'a kaydet (yalnızca örnek, gerçek backend yok)
+            localStorage.setItem('stajyerFormDolduruldu', JSON.stringify(formData));
+
+            form.style.display = 'none';
+            message.innerHTML = 'Kaydınız oluşturuldu!';
+        });
+    });
+</script>
+<script>
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+        e.preventDefault(); // sayfa yenilenmesini engelle
+
+        let alertBox = document.getElementById("formAlert");
+
+        // Alerti göster
+        alertBox.classList.remove("d-none");
+
+        // Formu sıfırla
+        this.reset();
+
+        // 4 saniye sonra alert kaybolsun
+        setTimeout(() => {
+            alertBox.classList.add("d-none");
+        }, 4000);
+    });
+</script>
+
+

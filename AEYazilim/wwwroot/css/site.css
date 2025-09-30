@@ -1,0 +1,344 @@
+html {
+    font-size: 14px;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+.hidden {
+    display: none;
+}
+
+
+/* Referanslar Section */
+.referanslar-section {
+    background-color: rgba(0,0,0,0.85); /* koyu cam efekt */
+    border-radius: 12px;
+    padding: 60px 20px;
+    overflow: hidden;
+}
+
+/* Baþlýk */
+.referanslar-section h2 {
+    color: #f1f1f1;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+}
+
+/* Logo Slider */
+.logo-slider {
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.logo-slider .logos {
+    display: inline-flex;
+    animation: slide-right 22s linear infinite;
+}
+
+/* Logolar */
+.logo-slider img {
+    height: 80px;
+    margin: 0 50px;
+    filter: grayscale(100%) brightness(0.9); /* gri kurumsal */
+    opacity: 0.8;
+    transition: filter 0.4s ease, transform 0.4s ease, opacity 0.4s ease;
+}
+
+.logo-slider img:hover {
+    filter: grayscale(0%) brightness(1.1); /* hover’da renkli */
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+/* Saðdan sola animasyon */
+@keyframes slide-right {
+    from { transform: translateX(100%); }
+    to { transform: translateX(-100%); }
+}
+
+/* Responsive (mobil uyum) */
+@media (max-width: 992px) {
+    .logo-slider img {
+        height: 60px;
+        margin: 0 30px;
+    }
+}
+
+@media (max-width: 576px) {
+    .logo-slider img {
+        height: 40px;
+        margin: 0 20px;
+    }
+    .referanslar-section h2 {
+        font-size: 1.4rem;
+    }
+}
+
+.yapayzeka-section {
+    background-color: rgba(0,0,0,0.85); /* Kurumsal koyu arka plan */
+    border-radius: 10px;
+    padding: 60px 20px;
+}
+    .yapayzeka-section h2 {
+        color: #fff;
+        font-weight: 600;
+    }
+    .yapayzeka-section p {
+        color: #ddd;
+        font-size: 1rem;
+    }
+    .yapayzeka-section img {
+        max-width: 100%;
+        height: auto;
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+.hukuk-section {
+    background-color: rgba(0,0,0,0.85); /* Kurumsal koyu arka plan */
+    border-radius: 10px;
+    padding: 60px 20px;
+}
+.hukuk-section h2 {
+    color: #fff;
+    font-weight: 600;
+}
+.hukuk-section p {
+    color: #ddd;
+    font-size: 1rem;
+}
+.hukuk-section img {
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+.IoT-section {
+    background-color: rgba(0,0,0,0.85); /* Kurumsal koyu arka plan */
+    border-radius: 10px;
+    padding: 60px 20px;
+}
+
+    .IoT-section h2 {
+        color: #fff;
+        font-weight: 600;
+    }
+
+    .IoT-section p {
+        color: #ddd;
+        font-size: 1rem;
+    }
+
+    .IoT-section img {
+        max-width: 100%;
+        height: auto;
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+.contact-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    backdrop-filter: blur(10px);
+    color: #fff;
+}
+
+    .contact-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+.biomedikalteknoloji-section {
+    background-color: rgba(255, 255, 255, 0.05); /* Kurumsal koyu arka plan */
+    border-radius: 10px;
+    padding: 60px 20px;
+}
+    .biomedikalteknoloji-section h2 {
+        color: #fff;
+        font-weight: 600;
+    }
+    .biomedikalteknoloji-section h4 {
+        color: #fff;
+        font-weight: 600;
+    }
+    .biomedikalteknoloji-section h3 {
+        color: #fff;
+        font-weight: 600;
+    }
+.biomedikalteknoloji-section p {
+    color: #ddd;
+    font-size: 1rem;
+}
+
+.biomedikalteknoloji-section img {
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+.mobilteknoloji-section {
+    background-color: rgba(0,0,0,0.85); /* Kurumsal koyu arka plan */
+    border-radius: 10px;
+    padding: 60px 20px;
+}
+.mobilteknoloji-section h2 {
+    color: #fff;
+    font-weight: 600;
+}
+    .mobilteknoloji-section p {
+        color: #ddd;
+        font-size: 1rem;
+    }
+    .mobilteknoloji-section img {
+        max-width: 100%;
+        height: auto;
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+.webteknoloji-section {
+    background-color: rgba(0,0,0,0.85); /* Kurumsal koyu arka plan */
+    border-radius: 10px;
+    padding: 60px 20px;
+}
+    .webteknoloji-section h2 {
+        color: #fff;
+        font-weight: 600;
+    }
+    .webteknoloji-section p {
+        color: #ddd;
+        font-size: 1rem;
+    }
+    .webteknoloji-section img {
+        max-width: 100%;
+        height: auto;
+        box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    }
+
+    .iletisim-section {
+        background-color: rgba(0, 0, 0, 0.85); /* Siyah yarý saydam */
+        backdrop-filter: none; /* Cam efektini kapatýr */
+        width: 100%;
+        border-radius: 10px; /* Köþeleri hafif yuvarlat */
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Hafif gölge */
+    }
+.bilisimdanismanlýgý-section {
+    background-color: #444;
+    width: 100%;
+    border-radius: 10px; /* Köþeleri hafif yuvarlat */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Hafif gölge */
+}
+.mutfak-section {
+    background-color: #444;
+    width: 100%;
+    border-radius: 10px; /* Köþeleri hafif yuvarlat */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Hafif gölge */
+}
+.eposta-section {
+    background-color: #444;
+    width: 100%;
+    border-radius: 10px; /* Köþeleri hafif yuvarlat */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Hafif gölge */
+}
+.hakkimizda-section {
+    background-color: #444;
+    width: 100%;
+    border-radius: 10px; /* Köþeleri hafif yuvarlat */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Hafif gölge */
+}
+.gizlilik-section {
+    background-color: #444;
+    width: 100%;
+    border-radius: 10px; /* Köþeleri hafif yuvarlat */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Hafif gölge */
+    max-height: 400px; /* yüksekliði sýnýrla */
+    overflow-y: auto; /* dikey scroll ekle */
+    overflow-x: hidden; /* yatay kaymayý engelle */
+    scrollbar-width: thin; /* firefox için ince scrollbar */
+    scrollbar-color: #444 transparent; 
+}
+    /* Chrome, Edge için özel scrollbar */
+    .gizlilik-section::-webkit-scrollbar {
+        width: 8px;
+    }
+
+    .gizlilik-section::-webkit-scrollbar-thumb {
+        background-color: rgba(255,255,255,0.4);
+        border-radius: 10px;
+    }
+<style>
+html {
+    scroll-behavior: smooth;
+}
+</style
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+/* Header kýsmýndaki navbar için koyu gri kurumsal renk */
+header .navbar {
+    background-color: #444 !important; /* koyu gri */
+    color: #f5f5f5;
+}
+
+    /* Navbar linkleri varsayýlan rengi */
+    header .navbar .nav-link,
+    header .navbar .navbar-brand {
+        color: #e0e0e0 !important; /* açýk gri */
+        transition: color 0.3s ease;
+    }
+
+       
+
+
+
+/* Yazýlar matrix üstünde okunaklý olsun */
+.text-center {
+    position: relative;
+    color: white;
+}
+/* Navbar linkleri */
+.navbar .nav-link {
+    color: #e0e0e0 !important; /* varsayýlan açýk gri */
+    transition: color 0.3s ease;
+}
+
+    /* Hover olunca daha açýk gri */
+    .navbar .nav-link:hover {
+        color: #bfbfbf !important;
+    }
+.footer {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 15px 15px 0 0;
+    font-size: 14px;
+}
+
+    .footer a {
+        text-decoration: none;
+        transition: color 0.3s;
+    }
+
+        .footer a:hover {
+            color: #00e0ff; /* turkuaz hover efekti */
+        }
+
+.social-icons i {
+    font-size: 18px;
+}
+
+
